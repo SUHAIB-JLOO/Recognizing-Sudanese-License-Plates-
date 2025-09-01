@@ -1,0 +1,6 @@
+train: .\dataset1\images\train  # Path to training images
+val: .\dataset1\images\val      # Path to validation images
+
+nc: 3  # Number of classes (1 for license plates)
+
+names: ['LP','Arabic number','State code']  # Name of the class
